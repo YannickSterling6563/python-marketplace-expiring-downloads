@@ -1,0 +1,19 @@
+# python-marketplace-expiring-downloads
+
+> Python service that publishes seller assets and returns expiring buyer download links.
+
+## What this repository proves
+
+User outcome: A typed Python workflow that uploads a seller asset and hands a buyer a short-lived signed URL.
+Use case: private-marketplace-downloads
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.object.presign`
+
+Infrai capabilities used: storage.bucket.create, storage.object.put, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_marketplace_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
